@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--DOCTYPE plist PUBLIC " -//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"-->
+<EXECUTE EXE="/home/Administrator/DirectAlignment">
+    <DirectAlignment option="build">
+        <ThreadNumber>1</ThreadNumber>
+        <Memory>10000</Memory>
+        <InputFile>Ecoli.fa</InputFile>
+        <OutputPath></OutputPath>
+        <Reference></Reference>
+        <InDelRate>0.050000</InDelRate>
+        <MismatchRate>0.050000</MismatchRate>
+        <SeedLength>0</SeedLength>
+        <MinLength>0</MinLength>
+        <MapQuality>3</MapQuality>
+        <DNAorRNA>1</DNAorRNA>
+        <Clip>0</Clip>
+        <OutputType>0</OutputType>
+        <IsPrintSam>0</IsPrintSam>
+    </DirectAlignment>
+</EXECUTE>
